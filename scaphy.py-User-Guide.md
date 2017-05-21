@@ -41,3 +41,5 @@ Then simply go into the Scripts directory and run the script:
 cd path/to/Scripts
 python scaco.py
 ```
+
+The output will be saved with the current time in the Output directory. ALL DONE!
