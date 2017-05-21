@@ -1,6 +1,9 @@
 ![SCEVT LOGO](https://github.com/pbieberstein/SCEVT/blob/master/documentation/scevt-logo.png)
 
+## What is SCEVT?
+--
 SCEVT is a tool to easily visualize and analyze scaffolds during de-novo genome assembly.
+
 
 SCEVT consists of two scripts:
 * scaal.py
@@ -11,7 +14,7 @@ SCEVT consists of two scripts:
 
 
 
-#### Progress:
+## Progress:
 --
 
 * scaal.py script is DONE ![#c5f015](https://placehold.it/15/c5f015/000000?text=+)
@@ -22,7 +25,7 @@ SCEVT consists of two scripts:
 
 
 
-#### Getting Started
+## Getting Started
 --
 
 **Getting the Files**
