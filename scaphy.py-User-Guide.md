@@ -39,7 +39,7 @@ simply un-comment this dictionary and specify the names of the scaffolds you wan
 Then simply go into the Scripts directory and run the script:
 ```bash
 cd path/to/Scripts
-python scaco.py
+python scaphy.py
 ```
 
 The output will be saved with the current time in the Output directory. ALL DONE!
