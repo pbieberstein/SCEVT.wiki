@@ -1,4 +1,4 @@
-## What is SCAAL and SCAPHY
+## What is **scaco** and **scaphy**
 
 **scaco.py** (Scaffold Comparison)
 
