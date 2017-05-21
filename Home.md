@@ -1,5 +1,3 @@
-Welcome to the SCEVT wiki!
-
 ![SCEVT LOGO](https://github.com/pbieberstein/SCEVT/blob/master/documentation/scevt-logo.png)
 
 SCEVT is a tool to easily visualize and analyze scaffolds during de-novo genome assembly.
