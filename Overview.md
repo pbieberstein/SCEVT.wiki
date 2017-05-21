@@ -8,7 +8,6 @@ Here is an example output:
 ![example scaphy output](https://github.com/pbieberstein/SCEVT/blob/master/documentation/scaphy_example_output.png)
 
 
--- 
 
 **scaco.py** (Scaffold Comparison) 
 --
