@@ -1,4 +1,4 @@
-## What is **scaco** and **scaphy**
+## What is 'scaco' and 'scaphy'
 
 **scaco.py** (Scaffold Comparison)
 
