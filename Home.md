@@ -12,7 +12,6 @@ SCEVT consists of two scripts:
 
 
 #### Progress:
-
 --
 
 * scaal.py script is DONE ![#c5f015](https://placehold.it/15/c5f015/000000?text=+)
@@ -24,7 +23,6 @@ SCEVT consists of two scripts:
 
 
 #### Getting Started
-
 --
 
 **Getting the Files**
