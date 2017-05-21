@@ -9,7 +9,9 @@ Here is an example output:
 
 
 -- 
+
 **scaco.py** (Scaffold Comparison) 
+--
 [How it Works]
 scaco directly compares two scaffolds based on gene annotations. It highlights and maps which genes are similar on the two scaffolds, and also highlights which genes are present on one but not the other. Additionally, it also plots the gaps within the scaffolds.
 
