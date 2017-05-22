@@ -1,5 +1,3 @@
-## What is 'scaphy' and 'scaco'
-
 **scaphy.py** (Scaffold to Physical Reference Mapping)
 -- 
 scaphy is a tool to visualize scaffolds in relation to a reference genome assembly. Specifically, it draws gaps within the scaffolds (esspecially helpful for BioNano assisted scaffolds) and draws mappings to a reference chromosome whenever the genes match. It also highlights when a gene is on the scaffold that is not on the specified chromosome on the reference genome (meaning you have probably anchored a new contig).
