@@ -5,7 +5,7 @@ scaphy is a tool to visualize scaffolds in relation to a reference genome assemb
 Here is an example output:
 ![example scaphy output](https://github.com/pbieberstein/SCEVT/blob/master/documentation/scaphy_example_output.png)
 
-[How to use](https://github.com/pbieberstein/SCEVT/wiki/scaal.py-User-Guide)
+[How to use](https://github.com/pbieberstein/SCEVT/wiki/scaphy.py-User-Guide)
 
 
 **scaco.py** (Scaffold Comparison) 
