@@ -1,6 +1,6 @@
 ## Input Files
 
-Make sure you have the fasta file for your scaffolds, the psl_file from the BLAT mapping of annotated genes onto you genome and the reference gff3 file which includes all the annotations for the current reference genome (in our case from phytozome).
+Make sure you have the fasta file for your scaffolds, the psl_file from the BLAT mapping of annotated genes onto your genome and the reference gff3 file which includes all the annotations for the current reference genome (in our case from phytozome).
 
 Specify the paths to these 3 files in the header of the scaphy.py script:
 ```bash
